@@ -15,7 +15,7 @@ interface, icons and themes. License notices and attributions ship inside each p
 
 | System | File | Notes |
 |---|---|---|
-| macOS 11+ (Intel and Apple Silicon) | [Download the universal DMG](https://github.com/alexanderlobo-spec/DraftCalc-releases/releases/download/v0.7.0-draftcalc.7/DraftCalc-0.7.0-draftcalc.7-macOS-universal-2026-11-27.dmg) | [Release notes and SHA-256](https://github.com/alexanderlobo-spec/DraftCalc-releases/releases/tag/v0.7.0-draftcalc.7) |
+| macOS 11+ (Intel and Apple Silicon) | [Download the universal DMG](https://github.com/alexanderlobo-spec/DraftCalc-releases/releases/download/v0.7.0-draftcalc.8/DraftCalc-0.7.0-draftcalc.8-macOS-universal-2026-12-02.dmg) | [Release notes and SHA-256](https://github.com/alexanderlobo-spec/DraftCalc-releases/releases/tag/v0.7.0-draftcalc.8) |
 | Windows 10/11 (x64) | [`windows/`](windows/) — `.exe` or portable `.zip` | No code-signing certificate: on first launch SmartScreen may warn; choose "More info › Run anyway". |
 
 Each file has a `.sha256` next to it for verification.
@@ -24,7 +24,7 @@ Each file has a `.sha256` next to it for verification.
 
 ### macOS
 
-1. [Download DraftCalc for macOS](https://github.com/alexanderlobo-spec/DraftCalc-releases/releases/download/v0.7.0-draftcalc.7/DraftCalc-0.7.0-draftcalc.7-macOS-universal-2026-11-27.dmg).
+1. [Download DraftCalc for macOS](https://github.com/alexanderlobo-spec/DraftCalc-releases/releases/download/v0.7.0-draftcalc.8/DraftCalc-0.7.0-draftcalc.8-macOS-universal-2026-12-02.dmg).
 2. Open the downloaded file. A window shows the DraftCalc icon next to the Applications folder.
 3. Drag DraftCalc onto Applications.
 4. Launch DraftCalc from Launchpad or the Applications folder. There is no warning: the app is notarized by Apple.
@@ -47,9 +47,9 @@ Download the new version's file and install it over the old one. Your workbooks 
 
 ## Current macOS version
 
-[0.7.0-draftcalc.7](https://github.com/alexanderlobo-spec/DraftCalc-releases/releases/tag/v0.7.0-draftcalc.7) (November 27, 2026).
+[0.7.0-draftcalc.8](https://github.com/alexanderlobo-spec/DraftCalc-releases/releases/tag/v0.7.0-draftcalc.8) (December 2, 2026).
 
-The selected language is preserved when another window that was already open closes.
+Columns inserted next to a hidden column are visible. Press ⌘Y to repeat a row or column insertion. If an action has been undone, ⌘Y redoes it first.
 
 ## Source code
 
